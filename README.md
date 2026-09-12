@@ -24,34 +24,48 @@
 
 ### ⚡ Technologies I've used & have varying levels of experience with
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
-![.NET](https://img.shields.io/badge/-.NET-black?style=flat-square&logo=dotnet)
-![C#](https://img.shields.io/badge/-CSharp-black?style=flat-square&logo=sharp)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![Go](https://img.shields.io/badge/-Go-black?style=flat-square&logo=Go)
+**Languages & Runtimes**\
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
+![Go](https://img.shields.io/badge/-Go-black?style=flat-square&logo=Go)
+![C#](https://img.shields.io/badge/-CSharp-black?style=flat-square&logo=sharp)
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
+![PHP](https://img.shields.io/badge/-PHP-black?style=flat-square&logo=PHP)
+![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
+![.NET](https://img.shields.io/badge/-.NET-black?style=flat-square&logo=dotnet)
+
+**Frameworks & Libraries**\
 ![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
 ![Angular](https://img.shields.io/badge/-Angular-black?style=flat-square&logo=angular)
 ![jQuery](https://img.shields.io/badge/-JQuery-black?style=flat-square&logo=jquery)
-![PHP](https://img.shields.io/badge/-PHP-black?style=flat-square&logo=PHP)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
 ![Express](https://img.shields.io/badge/-Express-black?style=flat-square&logo=express)
 ![Zod](https://img.shields.io/badge/-Zod-black?style=flat-square&logo=zod)
 ![tRPC](https://img.shields.io/badge/-tRPC-black?style=flat-square&logo=trpc)
+
+**Databases**\
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
+![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
+![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
+
+**Testing**\
 ![Jest](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest)
 ![Supertest](https://img.shields.io/badge/-Supertest-black?style=flat-square&logo=supertest)
+
+**DevOps & Infrastructure**\
+![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-black?style=flat-square&logo=Kubernetes)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-black?style=flat-square&logo=rabbitmq)
-![Google Cloud Platform](https://img.shields.io/badge/-Google%20Cloud%20Platform-black?style=flat-square&logo=googlecloud)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=googlecloud)
+![Google Cloud Platform](https://img.shields.io/badge/-Google%20Cloud%20Platform-black?style=flat-square&logo=googlecloud)\
 ![macOS](https://img.shields.io/badge/-macOS-black?style=flat-square&logo=macos)
 ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)
+
+**AI**\
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-black?style=flat-square&logo=claudecode)
 
 ---
 ### ⚡ My Stats
