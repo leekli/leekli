@@ -1,8 +1,6 @@
 <link href="style.css" rel="stylesheet"></link>
 
-## 李 li [lee] 👋
-
-### ❤️ I am a...
+## 李 lee 👋
 	
 &nbsp;&nbsp;&nbsp;&nbsp; 🧑‍💻 $${\color{cornflowerblue}Coder}$$
 
@@ -26,9 +24,9 @@
 
 **Languages & Runtimes**\
 ![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css)
+![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css)\
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)\
 ![Go](https://img.shields.io/badge/-Go-black?style=flat-square&logo=Go)
 ![C#](https://img.shields.io/badge/-CSharp-black?style=flat-square&logo=sharp)
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
@@ -52,13 +50,15 @@
 **Testing**\
 ![Jest](https://img.shields.io/badge/-Jest-black?style=flat-square&logo=jest)
 ![Supertest](https://img.shields.io/badge/-Supertest-black?style=flat-square&logo=supertest)
+![Xunit](https://img.shields.io/badge/-Xunit-black?style=flat-square&logo=xunit)
 
 **DevOps & Infrastructure**\
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+![GitLab](https://img.shields.io/badge/-GitLab-181717?style=flat-square&logo=gitlab)\
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-black?style=flat-square&logo=Kubernetes)
-![Kubernetes](https://img.shields.io/badge/-Terraform-black?style=flat-square&logo=terraform)
+![Terraform](https://img.shields.io/badge/-Terraform-black?style=flat-square&logo=terraform)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-black?style=flat-square&logo=rabbitmq)\
 ![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=googlecloud)
 ![Google Cloud Platform](https://img.shields.io/badge/-Google%20Cloud%20Platform-black?style=flat-square&logo=googlecloud)\
